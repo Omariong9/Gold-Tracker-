@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسعار الذهب الآن</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+
+  <div class="container">
+    <h1>💰 أسعار الذهب حسب الدولة</h1>
+
+    <select id="countrySelect">
+      <option value="USD">USD</option>
+      <option value="EGP">EGP</option>
+      <option value="SAR">SAR</option>
+      <option value="AED">AED</option>
+      <option value="EUR">EUR</option>
+      <option value="GBP">GBP</option>
+    </select>
+
+    <div id="loader" class="loader hidden"></div>
+    <div id="error" class="error"></div>
+
+    <div id="result" class="card hidden">
+      <p>سعر الأونصة: <span id="ouncePrice">--</span></p>
+
+      <h3>💎 بالدولار</h3>
+      <p>عيار 24: <span id="gram24USD">--</span></p>
+      <p>عيار 21: <span id="gram21USD">--</span></p>
+      <p>عيار 18: <span id="gram18USD">--</span></p>
+
+      <h3>💰 بالعملة المحلية</h3>
+      <p>عيار 24: <span id="gram24Local">--</span></p>
+      <p>عيار 21: <span id="gram21Local">--</span></p>
+      <p>عيار 18: <span id="gram18Local">--</span></p>
+
+      <p class="rate">💵 1 USD = <span id="usdRate">--</span></p>
+      <p id="note" class="note"></p>
+    </div>
+
+    <div class="buttons">
+      <button id="reloadBtn">🔄 إعادة التحديث</button>
+      <button id="homeBtn">🏠 الصفحة الرئيسية</button>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

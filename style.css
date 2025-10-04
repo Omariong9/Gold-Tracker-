@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0a0a23, #01010a);
+  color: #fff;
+  text-align: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* خلفية ثلاثية الأبعاد */
+.stars {
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(white 1px, transparent 1px);
+  background-size: 3px 3px;
+  animation: moveStars 200s linear infinite;
+  opacity: 0.3;
+  z-index: -1;
+}
+
+@keyframes moveStars {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-500px, -500px); }
+}
+
+/* الإطار */
+.container {
+  max-width: 420px;
+  margin: 8vh auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  animation: floatBox 6s ease-in-out infinite;
+}
+
+@keyframes floatBox {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+h1 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+select, button {
+  padding: 10px 15px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ffd700, #ffb700);
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.loader {
+  border: 6px solid rgba(255, 255, 255, 0.3);
+  border-top: 6px solid gold;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.hidden { display: none; }
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+  transition: all 0.5s ease;
+}
+
+.rate {
+  color: #ffdf00;
+  margin-top: 10px;
+}
+
+.note {
+  color: #ccc;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+.error {
+  color: #ff4444;
+  margin-top: 10px;
+  font-weight: bold;
+}
